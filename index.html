@@ -7,6 +7,27 @@
     <title>weather app</title>
   </head>
   <body>
- 
+    <div class="container">
+      <h1>Weather App</h1>
+
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name..." />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="weather-card" id="weatherCard">
+        <h2 id="cityName"></h2>
+        <img id="weatherIcon" />
+        <p id="temperature"></p>
+        <p id="description"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+      </div>
+      <h2>5 day prediction</h2>
+      <div id="daily" class="forecast-row"></div>
+
+      <p id="errorMessage" class="error"></p>
+    </div>
+    <script type="module" src="src/main.js"></script>
   </body>
 </html>
