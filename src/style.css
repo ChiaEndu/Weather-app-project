@@ -80,7 +80,7 @@ button:hover {
   min-width: 70px;
   text-align: center;
   font-size: 14px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 10px #0001;
 }
 
 .forecast-card img {
@@ -88,7 +88,7 @@ button:hover {
 }
 
 .error {
-  color: red;
+  color: #fe2400;
   margin-top: 10px;
 }
 
