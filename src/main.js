@@ -2,16 +2,16 @@ import './style.css'
 const apiKey = import.meta.env.VITE_API_KEY
 
 // ========================
-const searchBtn = document.getElementById('searchBtn')
-const cityInput = document.getElementById('cityInput')
+const searchBtn = document.getElementById('search-btn')
+const cityInput = document.getElementById('city-input')
 
-const cityName = document.getElementById('cityName')
+const cityName = document.getElementById('city-name')
 const temperature = document.getElementById('temperature')
 const description = document.getElementById('description')
 const humidity = document.getElementById('humidity')
 const wind = document.getElementById('wind')
-const weatherIcon = document.getElementById('weatherIcon')
-const errorMessage = document.getElementById('errorMessage')
+const weatherIcon = document.getElementById('weather-icon')
+const errorMessage = document.getElementById('error-message')
 const dailyContainer = document.getElementById('daily')
 
 // SEARCH BUTTON
